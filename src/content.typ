@@ -22,22 +22,22 @@
 // No --input flag (or company=base) produces the generic resume.
 #let overviews = (
   base: [
-    Senior Software Engineer specializing in large-scale data platforms, distributed systems, and ML infrastructure. 10+ years building high-throughput ingestion pipelines, analytics platforms, and real-time inference systems in AWS and Kubernetes environments. Strong cross-functional partner experienced in translating ambiguous manufacturing and research requirements into resilient, production-grade systems.
+    Senior Software Engineer with 10+ years of experience building data platforms, distributed systems, and ML infrastructure on AWS and Kubernetes. Built high-throughput ingestion pipelines, Iceberg analytics platforms, and real-time inference services across manufacturing and research teams. Comfortable working directly with engineers and researchers to scope open-ended problems and ship reliable production software.
   ],
   temporal: [
-    Senior Software Engineer specializing in distributed systems, fault-tolerant infrastructure, and developer platforms. 10+ years building high-throughput Go-based coordination and ingestion systems, multi-tenant AWS/Kubernetes services, and HA monitoring stacks. Deep operational focus: designing systems that stay correct and recoverable under real-world failure, and building the tooling that lets other engineers ship reliably.
+    Senior Software Engineer with 10+ years of experience building distributed systems, fault-tolerant infrastructure, and developer platforms. Built high-throughput Go coordination and ingestion services, multi-tenant AWS and Kubernetes workloads, and HA monitoring stacks. Focused on services that recover cleanly from failure and internal tooling that helps other teams ship reliably.
   ],
   chainguard: [
-    Senior Software Engineer specializing in secure cloud-native infrastructure, build and packaging pipelines, and platform engineering. 10+ years shipping Go and Python systems to AWS and Kubernetes, including CI/CD and packaging pipelines for isolated, security-sensitive environments and IAM credential-vending models enforcing least-privilege access. Strong track record driving toolchain and infrastructure failures to root cause in production.
+    Senior Software Engineer with 10+ years of experience building cloud-native infrastructure, build and packaging pipelines, and internal platforms. Shipped Go and Python services on AWS and Kubernetes, including CI/CD and packaging pipelines for isolated environments and AWS IAM credential vending for least-privilege S3 access. Experienced debugging toolchain and infrastructure failures in production.
   ],
   overland: [
-    Senior Software Engineer specializing in real-time ML infrastructure, edge systems, and sensor data platforms, with roots in industrial robotics. 10+ years building fault-tolerant edge daemons, real-time inference pipelines for arbitrary containerized models, and large-scale telemetry ingestion in AWS/Kubernetes. Began career developing control software for robotic systems; deeply comfortable where software meets hardware in the field.
+    Senior Software Engineer with 10+ years of experience building real-time ML infrastructure, edge systems, and sensor data platforms. Built fault-tolerant edge daemons, real-time inference pipelines for containerized models, and large-scale telemetry ingestion on AWS and Kubernetes. Started career writing control software for industrial robotics and lab automation, with hands-on experience deploying software to physical hardware.
   ],
   gable: [
-    Senior Software Engineer specializing in data platforms, schema quality at scale, and the boundary between producers and consumers. 10+ years building ingestion pipelines, Iceberg-based lakehouse architecture, and analytics infrastructure in AWS/Kubernetes, including compliance-grade collection where schema correctness and ownership are non-negotiable. Experienced partner to both the engineers generating telemetry and the researchers consuming it.
+    Senior Software Engineer with 10+ years of experience building data platforms, ingestion pipelines, and Iceberg-based lakehouse infrastructure on AWS and Kubernetes. Built compliance-grade telemetry collection and strongly typed schema systems with clear data ownership. Experienced working closely with the engineers generating telemetry and the researchers consuming it.
   ],
   stoke: [
-    Senior Software Engineer specializing in manufacturing and test data systems, analytics platforms, and real-time telemetry, with a mechanical engineering foundation. 10+ years building high-throughput ingestion, lakehouse analytics, and observability stacks (Prometheus, Grafana) in AWS/Kubernetes. Began career in industrial robotics and hardware automation; fluent in both the data and the machines that generate it.
+    Senior Software Engineer with 10+ years of experience building manufacturing and test data systems, analytics platforms, and real-time telemetry, with a background in mechanical engineering. Built high-throughput ingestion pipelines, Iceberg lakehouse analytics, and Prometheus/Grafana monitoring stacks on AWS and Kubernetes. Started career in industrial robotics and lab automation, working directly with hardware and test systems.
   ],
 )
 
