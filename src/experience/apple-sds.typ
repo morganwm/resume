@@ -2,11 +2,11 @@
   title: "ML & Rule-Based Decisioning Engine",
   name: "SDE",
   bullets: (
-    "Co-architected a decisioning engine combining real-time ML scoring with rule-based business logic",
-    "Partnered with stakeholders to codify complex business rules into standardized, strongly typed schemas",
-    "Spearheaded an audit logging and configuration management system for versioned, traceable rule deployments",
-    "Compiled the engine to WebAssembly (WASM) to enable live, in-browser testing and debugging of rule configurations",
-    "Integrated GenAI tooling to help simplify rules, business logic, and observability insights for users",
+    "Co-designed and built a decisioning engine combining real-time ML scoring with rule-based business logic",
+    "Worked with stakeholders to convert complex business rules into strongly typed schemas",
+    "Built an audit logging and configuration management system to version and track rule deployments",
+    "Compiled the engine to WebAssembly (WASM) for live in-browser testing and debugging of rule configurations",
+    "Integrated GenAI tooling to simplify rules, business logic, and observability for users",
   ),
 )
 
